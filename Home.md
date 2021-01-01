@@ -1,6 +1,7 @@
-![logo](screens/yarle-logo.png)
+![](https://github.com/akosbalasko/yarle/blob/master/screens/yarle-logo.png?raw=true)
 
-# yarle: Yet Another Rope Ladder from Evernote
+
+Yarle is the ultimate converter tool for you to grab your notes from Evernote and transform into Markdown format.
 
 ## Features:
 
