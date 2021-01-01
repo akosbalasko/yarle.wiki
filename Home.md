@@ -5,7 +5,7 @@ Yarle is the ultimate converter tool for you to grab your notes from Evernote an
 
 ## Features:
 
-### :bulb: Yarle can convert notes containing:
+### :bulb: Yarle converts notes containing:
 - :memo: Text
 - :link: External links
 - :link: Internal links among Evernote notes
