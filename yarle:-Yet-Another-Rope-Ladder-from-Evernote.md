@@ -1,16 +1,17 @@
 
 ![](https://github.com/akosbalasko/yarle/blob/master/screens/yarle-logo.png?raw=true)
 
-# yarle: Yet Another Rope Ladder from Evernote
 
-A tool that converts enex note(s) into Markdown format in order to let you escape from Evernote universe with all your belongings.
+Yarle is the ultimate converter tool for you to grab your notes from Evernote and transform into Markdown format.
 
 ## Features:
 
 - Works with enex files that contain single or multiple notes also.
-- Works with notes that contain pictures too.
-- Puts `title`, `creation time`, `update time`, `tags`, and `latlong` meta-information into md as metadata.
-- Updates md files' access and modification timestamps according to the notes' update time.
+- Folder of enex files supported.
+- Works with notes with pictures or attachments.
+- Webclips supported.
+- Metadata support: Puts `title`, `creation time`, `update time`, `tags`, and `latlong` `source` meta-information into md as metadata.
+- Updates md files' creation, access, and modification timestamps according to the notes' original create/update/modification time.
 - Organizes all attachments into a _resources subfolder (to keep the notes' folder as simple as possible).
 - Creates Markdown files matching to user-defined templates, see Templates introduced. See [How to use templates with YARLE](Templates.md) for details.
 
