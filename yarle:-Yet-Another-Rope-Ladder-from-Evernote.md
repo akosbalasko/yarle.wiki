@@ -6,14 +6,25 @@ Yarle is the ultimate converter tool for you to grab your notes from Evernote an
 
 ## Features:
 
-- Works with enex files that contain single or multiple notes also.
-- Folder of enex files supported.
-- Works with notes with pictures or attachments.
-- Webclips supported.
+Yarle can convert notes containing:
+- Text
+- External links
+- Internal links among Evernote notes
+- Codeblocks
+- Inline Images
+- Attachments
+- Webclips
+
+Works with: 
+- single enex file (one notebook exported from Evernote)
+- or a folder of enex files supported (several notebooks exported and placed into the same folder locally)
+
+Highly customizable: 
+
 - Metadata support: Puts `title`, `creation time`, `update time`, `tags`, and `latlong` `source` meta-information into md as metadata.
+- Creates Markdown files matching to user-defined templates, see Templates introduced. See [How to use templates with YARLE](Templates.md) for details.
 - Updates md files' creation, access, and modification timestamps according to the notes' original create/update/modification time.
 - Organizes all attachments into a _resources subfolder (to keep the notes' folder as simple as possible).
-- Creates Markdown files matching to user-defined templates, see Templates introduced. See [How to use templates with YARLE](Templates.md) for details.
 
 ## Prerequisite
 
