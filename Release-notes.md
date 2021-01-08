@@ -1,4 +1,9 @@
+## Version 3.6.0
 
+- Changelog: 
+   1. Date form is now customizable, you can specify the requested format in ISO-8601 in dateFormat property. 
+   2. Bug fixed: Multiple content in note conversion failed (https://github.com/akosbalasko/yarle/issues/167).
+ 
 ## Version 3.5.0
 - Changelog:
    1. Nested tags supported
