@@ -1,4 +1,9 @@
-## Version 3.6.0
+## Version 3.7.0
+- Changelog:
+   1. Latitude-longitude fix
+   2. Metadata config options replaced by setting them on the template, for instance if you put the tag placeholder of a given metadata, it means that you would like to have it in the md file ( previously it had to be set skipTags to false) 
+
+## Version 3.6.0
 
 - Changelog: 
    1. Date form is now customizable, you can specify the requested format in ISO-8601 in dateFormat property. 
