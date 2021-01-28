@@ -1,3 +1,9 @@
+## Version 3.9.1
+- Changelog:
+   1. Resources folder can be shared among the notes
+   2. Absolute config and output paths supported
+   3. Use Obsidian-style image syntax to keep the original resolution of internal images (Configurable) 
+
 ## Version 3.7.0
 - Changelog:
    1. Latitude-longitude fix
